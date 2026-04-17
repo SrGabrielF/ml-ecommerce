@@ -48,7 +48,7 @@ Isso ocorreu porque as variáveis utilizadas como entrada (**Quantity** e **Unit
 
 ### 📸 Exemplo do problema
 
-![Data Leakage](images/data_leakage_exemplo.jpeg)
+![Data Leakage](images/data_leakage_exemplo.jpg)
 
 ---
 
@@ -71,7 +71,7 @@ Após a correção, o modelo apresentou:
 
 ### 📸 Resultado do modelo
 
-![Resultado](images/modelo_corrigido.jpeg)
+![Resultado](images/modelo_corrigido.jpg)
 
 ---
 
